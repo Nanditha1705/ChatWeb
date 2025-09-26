@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat App</title>
+  <link rel="stylesheet" href="Style.css">
+  <script defer src="/socket.io/socket.io.js"></script>
+  <script defer src="Script.js"></script>
+</head>
+<body>
+  <!-- Login Screen -->
+  <div id="login-screen" class="login-container">
+    <h2>Login as</h2>
+    <button onclick="loginAs('Alice')">Alice</button>
+    <button onclick="loginAs('Jane')">Jane</button>
+  </div>
+
+  <!-- Chat Screen -->
+  <div id="chat-screen" class="main-container" style="display:none;">
+    <aside class="sidebar">
+      <h2>Chats</h2>
+      <ul id="chat-list">
+        <!-- Will only show friend -->
+      </ul>
+    </aside>
+    <section class="chat-area">
+      <div class="chat-header">
+        <img src="" alt="User" class="avatar" id="chat-avatar">
+        <span class="chat-title" id="chat-title"></span>
+      </div>
+      <div id="messages" class="messages"></div>
+      <form id="send-form">
+        <input type="text" id="message-input" placeholder="Type a message..." autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </div>
+</body>
+</html>
